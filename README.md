@@ -1,4 +1,4 @@
-# SHARK-12
+# sharkzwölf
 
 A portable, battery-powered 12-key MIDI controller, arpeggiator, and 12-step sequencer built on the **Raspberry Pi Pico 2 W (RP2350)**.
 
