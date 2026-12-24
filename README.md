@@ -1,5 +1,12 @@
 # sharkzwölf
 
+<p align="center">
+  <img src="sharkzwolf1.jpg" alt="sharkzwölf hero" width="680">
+</p>
+
+| <img src="sharkzwolf2.jpg" width="220"> | <img src="sharkzwolf3.jpg" width="220"> | <img src="sharkzwolf4.jpg" width="220"> | <img src="sharkzwolf5.jpg" width="220"> |
+| :---: | :---: | :---: | :---: |
+
 A portable, battery-powered 12-key MIDI controller, arpeggiator, and 12-step sequencer built on the **Raspberry Pi Pico 2 W (RP2350)**.
 
 ## Features

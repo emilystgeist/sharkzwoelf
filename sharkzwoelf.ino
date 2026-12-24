@@ -344,7 +344,7 @@ void setup() {
   midiChar = new BLECharacteristic(BLEUUID("7772E5DB-3868-4112-A1A9-F2669D106BF3"), BLERead | BLEWrite | BLENotify);
   midiService->addCharacteristic(midiChar);
   server->addService(midiService);
-  BLE.begin("Sharkropad 2W");
+  BLE.begin("SHARKZWOLF");
   for (uint8_t c = 0; c < 4; c++) { pinMode(*(COL_PINS + c), OUTPUT); digitalWrite(*(COL_PINS + c), HIGH); }
   for (uint8_t r = 0; r < 3; r++) pinMode(*(ROW_PINS + r), INPUT_PULLUP);
   pinMode(ENC_CLK, INPUT_PULLUP);
